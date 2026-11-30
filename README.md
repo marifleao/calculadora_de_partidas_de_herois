@@ -119,7 +119,7 @@ A função principal devolve o saldo e o nível. O programa guarda esse retorno 
 ## 📁 Arquivos
 
 ```text
-calculadora-de_partidas_de_herois/
+calculadora_de_partidas_de_herois/
 ├── js/
 │   └── main.js     # programa interativo no console
 └── README.md       # este guia
